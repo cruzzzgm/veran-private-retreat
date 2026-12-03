@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VÉRAN — Private Retreat | Resort entre montanhas</title>
+  <meta name="description" content="Conheça o conceito de resort privativo VÉRAN: arquitetura contemporânea, suítes panorâmicas, natureza e bem-estar.">
+  <meta name="theme-color" content="#101813">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="VÉRAN — Private Retreat">
+  <meta property="og:title" content="VÉRAN — Private Retreat | Resort entre montanhas">
+  <meta property="og:description" content="Conheça o conceito de resort privativo VÉRAN: arquitetura contemporânea, suítes panorâmicas, natureza e bem-estar.">
+  <meta property="og:image" content="https://veran-private-retreat.vercel.app/assets/img/og/veran-og-1200x630.jpg">
+  <meta property="og:url" content="https://veran-private-retreat.vercel.app/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- ?v=: versões anteriores ficam em cache do navegador; sem isto, HTML novo pode rodar com CSS/JS antigos -->
+  <link rel="stylesheet" href="assets/css/edicao.css?v=12">
+  <link rel="stylesheet" href="assets/css/calendario.css?v=6">
+  <script>document.documentElement.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-on','intro-espera')}catch(e){}</script>
+</head>
+<body>
+<div class="intro" aria-hidden="true" data-intro>
+  <svg class="intro__svg" width="100%" height="100%"><defs><mask id="intro-m" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%"><rect width="100%" height="100%" fill="#fff"/><text data-intro-txt x="50%" y="50%" text-anchor="middle" dominant-baseline="central" fill="#000">VÉRAN</text></mask></defs><rect width="100%" height="100%" fill="#101813" mask="url(#intro-m)"/></svg>
+</div>
+<a class="pular" href="#manifesto">Pular para o conteúdo</a>
+
+<!-- ============ Cabeçalho ============ -->
+<header class="topo" data-topo>
+  <a class="topo__marca" href="#topo" aria-label="VÉRAN, Private Retreat, início">VÉRAN</a>
+  <nav class="topo__nav" aria-label="Principal">
+    <a href="#suites">Suítes</a>
+    <a href="#arquitetura">Arquitetura</a>
+    <a href="#um-dia">Um dia no VÉRAN</a>
+  </nav>
+  <a class="acao acao--pequena" href="reservas/">Reservar</a>
+  <button class="topo__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu-abrir>Menu</button>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden data-menu>
+  <button class="menu__fechar" type="button" data-menu-fechar>Fechar</button>
+  <nav aria-label="Menu principal">
+    <ul class="menu__lista">
+      <li><a href="#suites">Suítes</a></li>
+      <li><a href="#arquitetura">Arquitetura</a></li>
+      <li><a href="#um-dia">Um dia no VÉRAN</a></li>
+      <li><a href="#reservar">Reservar</a></li>
+    </ul>
+  </nav>
+  <p class="menu__nota">Projeto conceitual de hospitalidade.</p>
+</div>
+
+<main>
+
+<!-- ============ 01 · Chegada ============ -->
+<section class="hero" id="topo" data-tom="escuro" data-cena="hero" aria-labelledby="hero-t">
+  <div class="hero__fixo">
+    <div class="hero__palco" data-palco>
+      <picture class="cam cam--fundo" data-cam="ceu">
+        <source media="(orientation: portrait)" type="image/avif" srcset="assets/img/hero/h02-p1-ceu-1080.avif 1080w, assets/img/hero/h02-p1-ceu-1440.avif 1440w, assets/img/hero/h02-p1-ceu-1882.avif 1882w" sizes="max(100vw, 56.28vh)">
+        <source media="(orientation: portrait)" type="image/webp" srcset="assets/img/hero/h02-p1-ceu-1080.webp 1080w, assets/img/hero/h02-p1-ceu-1440.webp 1440w, assets/img/hero/h02-p1-ceu-1882.webp 1882w" sizes="max(100vw, 56.28vh)">
+        <source type="image/avif" srcset="assets/img/hero/h01-p1-ceu-1920.avif 1920w, assets/img/hero/h01-p1-ceu-2560.avif 2560w, assets/img/hero/h01-p1-ceu-3344.avif 3344w" sizes="max(100vw, 177.7vh)">
+        <img src="assets/img/hero/h01-p1-ceu-2560.webp" srcset="assets/img/hero/h01-p1-ceu-1920.webp 1920w, assets/img/hero/h01-p1-ceu-2560.webp 2560w, assets/img/hero/h01-p1-ceu-3344.webp 3344w" sizes="max(100vw, 177.7vh)" width="3344" height="1982" alt="" fetchpriority="high">
+      </picture>
+      <p class="hero__marca" aria-hidden="true" data-marca>VÉRAN</p>
+      <picture class="cam cam--fundo" data-cam="montanhas">
+        <source media="(orientation: portrait)" type="image/avif" srcset="assets/img/hero/h02-p1-montanhas-1080.avif 1080w, assets/img/hero/h02-p1-montanhas-1440.avif 1440w, assets/img/hero/h02-p1-montanhas-1882.avif 1882w" sizes="max(100vw, 56.28vh)">
+        <source media="(orientation: portrait)" type="image/webp" srcset="assets/img/hero/h02-p1-montanhas-1080.webp 1080w, assets/img/hero/h02-p1-montanhas-1440.webp 1440w, assets/img/hero/h02-p1-montanhas-1882.webp 1882w" sizes="max(100vw, 56.28vh)">
+        <source type="image/avif" srcset="assets/img/hero/h01-p1-montanhas-1920.avif 1920w, assets/img/hero/h01-p1-montanhas-2560.avif 2560w, assets/img/hero/h01-p1-montanhas-3344.avif 3344w" sizes="max(100vw, 177.7vh)">
+        <img src="assets/img/hero/h01-p1-montanhas-2560.webp" srcset="assets/img/hero/h01-p1-montanhas-1920.webp 1920w, assets/img/hero/h01-p1-montanhas-2560.webp 2560w, assets/img/hero/h01-p1-montanhas-3344.webp 3344w" sizes="max(100vw, 177.7vh)" width="3344" height="1982" alt="" fetchpriority="high">
+      </picture>
+      <picture class="cam" data-cam="p2">
+        <source media="(orientation: portrait)" type="image/avif" srcset="assets/img/hero/h02-p2-1080.avif 1080w, assets/img/hero/h02-p2-1440.avif 1440w, assets/img/hero/h02-p2-1882.avif 1882w" sizes="max(100vw, 56.28vh)">
+        <source media="(orientation: portrait)" type="image/webp" srcset="assets/img/hero/h02-p2-1080.webp 1080w, assets/img/hero/h02-p2-1440.webp 1440w, assets/img/hero/h02-p2-1882.webp 1882w" sizes="max(100vw, 56.28vh)">
+        <source type="image/avif" srcset="assets/img/hero/h01-p2-1920.avif 1920w, assets/img/hero/h01-p2-2560.avif 2560w, assets/img/hero/h01-p2-3344.avif 3344w" sizes="max(100vw, 177.7vh)">
+        <img src="assets/img/hero/h01-p2-2560.webp" srcset="assets/img/hero/h01-p2-1920.webp 1920w, assets/img/hero/h01-p2-2560.webp 2560w, assets/img/hero/h01-p2-3344.webp 3344w" sizes="max(100vw, 177.7vh)" width="3344" height="1882" alt="" fetchpriority="high">
+      </picture>
+      <picture class="cam" data-cam="p3">
+        <source media="(orientation: portrait)" type="image/avif" srcset="assets/img/hero/h02-p3-1080.avif 1080w, assets/img/hero/h02-p3-1440.avif 1440w, assets/img/hero/h02-p3-1882.avif 1882w" sizes="max(100vw, 56.28vh)">
+        <source media="(orientation: portrait)" type="image/webp" srcset="assets/img/hero/h02-p3-1080.webp 1080w, assets/img/hero/h02-p3-1440.webp 1440w, assets/img/hero/h02-p3-1882.webp 1882w" sizes="max(100vw, 56.28vh)">
+        <source type="image/avif" srcset="assets/img/hero/h01-p3-1920.avif 1920w, assets/img/hero/h01-p3-2560.avif 2560w, assets/img/hero/h01-p3-3344.avif 3344w" sizes="max(100vw, 177.7vh)">
+        <img src="assets/img/hero/h01-p3-2560.webp" srcset="assets/img/hero/h01-p3-1920.webp 1920w, assets/img/hero/h01-p3-2560.webp 2560w, assets/img/hero/h01-p3-3344.webp 3344w" sizes="max(100vw, 177.7vh)" width="3344" height="1882" alt="Resort contemporâneo de pedra, madeira e vidro ao entardecer, com piscina de borda infinita diante de montanhas de picos nevados e um vale com névoa." fetchpriority="high">
+      </picture>
+    </div>
+    <div class="hero__veu" aria-hidden="true"></div>
+    <div class="hero__escuro" aria-hidden="true"></div>
+
+    <div class="hero__conteudo" data-hero-texto>
+      <p class="rotulo rotulo--claro entra" style="--d: 900ms">Private Retreat · Entre montanhas</p>
+      <h1 class="hero__titulo" id="hero-t">
+        <span class="linha"><span class="entra" style="--d: 1000ms">Uma forma extraordinária</span></span>
+        <span class="linha"><span class="entra" style="--d: 1100ms">de viver <em>as montanhas.</em></span></span>
+      </h1>
+      <p class="hero__lede entra" style="--d: 1300ms">Um resort privativo de luxo, onde arquitetura contemporânea, natureza e hospitalidade se encontram.</p>
+    </div>
+
+    <!-- Reserva rápida: GET para /reservas/; sem JavaScript, os campos nativos de data continuam funcionando. -->
+    <form class="barra entra" style="--d: 1500ms" action="reservas/" method="get" data-estadia aria-label="Planejar minha estadia">
+      <div class="barra__campo barra__campo--datas" data-periodo>
+        <input type="date" name="entrada" aria-label="Entrada">
+        <input type="date" name="saida" aria-label="Saída">
+      </div>
+      <label class="barra__campo barra__campo--curto"><span>Hóspedes</span>
+        <select name="hospedes"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option></select>
+      </label>
+      <button class="acao" type="submit">Planejar minha estadia</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ 02 · Manifesto (sobe sobre o hero com a curva da laje) ============ -->
+<section class="manifesto" id="manifesto" tabindex="-1" data-tom="escuro" data-cena="manifesto" aria-labelledby="manifesto-t">
+  <div class="manifesto__fixo">
+    <svg class="cotas" aria-hidden="true" data-cotas="9" preserveAspectRatio="none" viewBox="0 0 1000 600"></svg>
+    <div class="manifesto__texto">
+      <p class="rotulo">O VÉRAN</p>
+      <h2 class="manifesto__frase" id="manifesto-t" data-palavras>A natureza ao redor. O conforto em cada detalhe.</h2>
+      <p class="manifesto__corpo">Entre florestas de coníferas e montanhas nevadas, o VÉRAN reúne suítes panorâmicas, arquitetura integrada à paisagem, gastronomia e espaços dedicados ao bem-estar. Uma experiência de hospedagem marcada pela privacidade.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 · Suítes: a janela se abre e vira o próprio seletor ============ -->
+<section class="suites" id="suites" tabindex="-1" data-tom="escuro" aria-labelledby="suites-t">
+  <div class="janela" data-cena="janela">
+    <div class="janela__fixo">
+      <div class="janela__quadro" data-janela>
+        <figure class="amb is-ativo" data-de="panorama" data-amb="Quarto">
+          <picture>
+            <source media="(orientation: portrait)" type="image/avif" srcset="assets/img/retiro/r02-suite-540.avif 540w, assets/img/retiro/r02-suite-720.avif 720w, assets/img/retiro/r02-suite-941.avif 941w" sizes="100vw">
+            <source media="(orientation: portrait)" type="image/webp" srcset="assets/img/retiro/r02-suite-540.webp 540w, assets/img/retiro/r02-suite-720.webp 720w, assets/img/retiro/r02-suite-941.webp 941w" sizes="100vw">
+            <source type="image/avif" srcset="assets/img/retiro/r01-suite-960.avif 960w, assets/img/retiro/r01-suite-1280.avif 1280w, assets/img/retiro/r01-suite-1672.avif 1672w" sizes="100vw">
+            <img src="assets/img/retiro/r01-suite-1280.webp" srcset="assets/img/retiro/r01-suite-960.webp 960w, assets/img/retiro/r01-suite-1280.webp 1280w, assets/img/retiro/r01-suite-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="Suíte Panorama ao entardecer: cama de plataforma baixa diante de uma parede de vidro do piso ao teto, com montanhas de picos nevados ao fundo." loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <figure class="amb" data-de="signature" data-amb="Estar">
+          <picture>
+            <source media="(orientation: portrait)" type="image/avif" srcset="assets/img/retiro/r04-signature-540.avif 540w, assets/img/retiro/r04-signature-720.avif 720w, assets/img/retiro/r04-signature-941.avif 941w" sizes="100vw">
+            <source media="(orientation: portrait)" type="image/webp" srcset="assets/img/retiro/r04-signature-540.webp 540w, assets/img/retiro/r04-signature-720.webp 720w, assets/img/retiro/r04-signature-941.webp 941w" sizes="100vw">
+            <source type="image/avif" srcset="assets/img/retiro/r03-signature-960.avif 960w, assets/img/retiro/r03-signature-1280.avif 1280w, assets/img/retiro/r03-signature-1672.avif 1672w" sizes="100vw">
+            <img src="assets/img/retiro/r03-signature-1280.webp" srcset="assets/img/retiro/r03-signature-960.webp 960w, assets/img/retiro/r03-signature-1280.webp 1280w, assets/img/retiro/r03-signature-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="Estar da Suíte Signature: lareira linear na parede de pedra e escada para o pavimento superior." loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <figure class="amb" data-de="signature" data-amb="Quarto">
+          <picture>
+            <source media="(orientation: portrait)" type="image/avif" srcset="assets/img/retiro/r06-dormitorio-540.avif 540w, assets/img/retiro/r06-dormitorio-720.avif 720w, assets/img/retiro/r06-dormitorio-941.avif 941w" sizes="100vw">
+            <source media="(orientation: portrait)" type="image/webp" srcset="assets/img/retiro/r06-dormitorio-540.webp 540w, assets/img/retiro/r06-dormitorio-720.webp 720w, assets/img/retiro/r06-dormitorio-941.webp 941w" sizes="100vw">
+            <source type="image/avif" srcset="assets/img/retiro/r05-dormitorio-960.avif 960w, assets/img/retiro/r05-dormitorio-1280.avif 1280w, assets/img/retiro/r05-dormitorio-1672.avif 1672w" sizes="100vw">
+            <img src="assets/img/retiro/r05-dormitorio-1280.webp" srcset="assets/img/retiro/r05-dormitorio-960.webp 960w, assets/img/retiro/r05-dormitorio-1280.webp 1280w, assets/img/retiro/r05-dormitorio-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="Quarto da Suíte Signature no pavimento superior, com vista para as montanhas." loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+
+      <div class="janela__texto">
+        <p class="rotulo rotulo--claro">As suítes</p>
+        <h2 class="janela__titulo" id="suites-t">Acorde diante <em>das montanhas.</em></h2>
+        <p class="janela__corpo">Conforto, materiais naturais e amplas janelas panorâmicas. Um espaço para descansar com privacidade, sem perder a conexão com a paisagem.</p>
+      </div>
+
+      <div class="suites__ui" data-suites-ui>
+        <p class="rotulo rotulo--claro suites__rot">Escolha sua suíte</p>
+        <div class="suites__abas" role="tablist" aria-label="Escolha a suíte">
+          <button class="suite" type="button" role="tab" id="tab-panorama" aria-selected="true" aria-controls="painel-amb" data-suite="panorama">
+            <span class="suite__nome">Panorama</span>
+            <span class="dado">52 m² · 2 hóspedes · vista do vale</span>
+          </button>
+          <button class="suite" type="button" role="tab" id="tab-signature" aria-selected="false" aria-controls="painel-amb" tabindex="-1" data-suite="signature">
+            <span class="suite__nome">Signature <em>Duplex</em></span>
+            <span class="dado">90 m² · 4 hóspedes · terraço privativo</span>
+          </button>
+        </div>
+        <div class="suites__amb" id="painel-amb" role="tabpanel" aria-labelledby="tab-panorama">
+          <span class="dado suites__onde">Ambientes</span>
+          <div class="suites__chips" role="group" aria-label="Ambientes da suíte" data-chips></div>
+          <p class="sr" aria-live="polite" data-amb-nome></p>
+        </div>
+        <a class="acao" href="reservas/?suite=panorama" data-reservar-suite>Reservar a Suíte Panorama</a>
+        <p class="suites__prov">Áreas e capacidades são parâmetros provisórios desta demonstração.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 · Arquitetura: prancha anotada ============ -->
+<section class="arq" id="arquitetura" tabindex="-1" data-tom="claro" data-cena="arq" aria-labelledby="arq-t">
+  <div class="arq__fixo">
+    <div class="arq__texto">
+      <p class="rotulo rotulo--escuro">Arquitetura</p>
+      <h2 class="titulo" id="arq-t">Desenhado para <em>pertencer</em> à paisagem.</h2>
+      <p class="corpo">Linhas contemporâneas, curvas orgânicas, pedra, madeira e vidro compõem uma arquitetura que acompanha o relevo e valoriza a natureza ao redor.</p>
+      <ol class="arq__legenda" aria-label="O que a arquitetura oferece ao hóspede">
+        <li data-n="1"><span class="dado">01</span> Uma chegada acolhedora</li>
+        <li data-n="2"><span class="dado">02</span> Madeira e luz quente</li>
+        <li data-n="3"><span class="dado">03</span> A paisagem dentro de cada espaço</li>
+        <li data-n="4"><span class="dado">04</span> Proteção e privacidade</li>
+      </ol>
+    </div>
+    <figure class="prancha" data-prancha>
+      <picture>
+        <source type="image/avif" srcset="assets/img/arquitetura/a01-chegada-960.avif 960w, assets/img/arquitetura/a01-chegada-1280.avif 1280w, assets/img/arquitetura/a01-chegada-1536.avif 1536w" sizes="(orientation: portrait) 100vw, 62vw">
+        <img src="assets/img/arquitetura/a01-chegada-1280.webp" srcset="assets/img/arquitetura/a01-chegada-960.webp 960w, assets/img/arquitetura/a01-chegada-1280.webp 1280w, assets/img/arquitetura/a01-chegada-1536.webp 1536w" sizes="(orientation: portrait) 100vw, 62vw" width="1536" height="1024" alt="Chegada ao VÉRAN na hora azul: monólito de pedra com o nome do resort, laje curva com forro de madeira iluminado, fachada de vidro e paredes de pedra." loading="lazy" decoding="async">
+      </picture>
+      <!-- cotas de arquitetura: ponto no elemento, linha de chamada, número -->
+      <svg class="prancha__cotas" viewBox="0 0 1000 667" preserveAspectRatio="none" aria-hidden="true">
+        <g class="cota" data-n="1"><circle cx="600" cy="390" r="5"/><path d="M600 390 L600 612 L700 612" pathLength="1"/></g>
+        <g class="cota" data-n="2"><circle cx="470" cy="160" r="5"/><path d="M470 160 L470 58 L590 58" pathLength="1"/></g>
+        <g class="cota" data-n="3"><circle cx="355" cy="330" r="5"/><path d="M355 330 L355 612 L470 612" pathLength="1"/></g>
+        <g class="cota" data-n="4"><circle cx="110" cy="360" r="5"/><path d="M110 360 L110 612 L210 612" pathLength="1"/></g>
+      </svg>
+      <span class="prancha__num" data-n="1" style="--x: 70%; --y: 91.8%">01</span>
+      <span class="prancha__num" data-n="2" style="--x: 59%; --y: 8.7%">02</span>
+      <span class="prancha__num" data-n="3" style="--x: 47%; --y: 91.8%">03</span>
+      <span class="prancha__num" data-n="4" style="--x: 21%; --y: 91.8%">04</span>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 05 · Um dia no VÉRAN ============ -->
+<a class="pular pular--secao" href="#reservar">Pular “Um dia no VÉRAN” e ir para reservas</a>
+<section class="dia" id="um-dia" tabindex="-1" data-tom="escuro" aria-labelledby="dia-t" data-cena="dia" data-momento="0">
+  <div class="dia__fixo">
+    <div class="dia__coluna">
+      <p class="rotulo">Da manhã à noite</p>
+      <h2 class="titulo titulo--claro" id="dia-t">Um dia <em>no VÉRAN.</em></h2>
+      <ol class="dia__lista" data-momentos>
+        <li><button type="button" class="momento is-ativo" data-i="0" aria-current="step"><span class="dado">Manhã</span><span class="momento__nome">Água aquecida e silêncio</span></button></li>
+        <li><button type="button" class="momento" data-i="1"><span class="dado">Fim de tarde</span><span class="momento__nome">A piscina diante do vale</span></button></li>
+        <li><button type="button" class="momento" data-i="2"><span class="dado">Hora azul</span><span class="momento__nome">Fogo entre as coníferas</span></button></li>
+        <li><button type="button" class="momento" data-i="3"><span class="dado">Noite</span><span class="momento__nome">Uma mesa à altura da paisagem</span></button></li>
+        <li><button type="button" class="momento" data-i="4"><span class="dado">Antes de dormir</span><span class="momento__nome">O aconchego da lareira</span></button></li>
+      </ol>
+      <div class="dia__progresso" aria-hidden="true"><span data-progresso></span></div>
+    </div>
+
+    <div class="dia__palco">
+      <figure class="quadro is-ativo" data-q="0">
+        <picture>
+          <source type="image/avif" srcset="assets/img/experiencias/b01-960.avif 960w, assets/img/experiencias/b01-1280.avif 1280w, assets/img/experiencias/b01-1672.avif 1672w" sizes="(orientation: portrait) 100vw, 58vw">
+          <img src="assets/img/experiencias/b01-1280.webp" srcset="assets/img/experiencias/b01-960.webp 960w, assets/img/experiencias/b01-1280.webp 1280w, assets/img/experiencias/b01-1672.webp 1672w" sizes="(orientation: portrait) 100vw, 58vw" width="1672" height="941" alt="Spa de manhã: piscina interna aquecida em pedra clara com vapor leve, espreguiçadeira com toalhas dobradas, jarra de água com limão e o vale de coníferas e picos nevados atrás do vidro." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <figure class="quadro" data-q="1">
+        <picture>
+          <source type="image/avif" srcset="assets/img/experiencias/e01-960.avif 960w, assets/img/experiencias/e01-1280.avif 1280w, assets/img/experiencias/e01-1672.avif 1672w" sizes="(orientation: portrait) 100vw, 58vw">
+          <img src="assets/img/experiencias/e01-1280.webp" srcset="assets/img/experiencias/e01-960.webp 960w, assets/img/experiencias/e01-1280.webp 1280w, assets/img/experiencias/e01-1672.webp 1672w" sizes="(orientation: portrait) 100vw, 58vw" width="1672" height="941" alt="Piscina de borda infinita ao entardecer, vista da altura de uma espreguiçadeira: toalhas dobradas, taças e uma lanterna acesa, com o vale e os picos nevados ao fundo." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <figure class="quadro" data-q="2">
+        <picture>
+          <source type="image/avif" srcset="assets/img/experiencias/e02-960.avif 960w, assets/img/experiencias/e02-1280.avif 1280w, assets/img/experiencias/e02-1672.avif 1672w" sizes="(orientation: portrait) 100vw, 58vw">
+          <img src="assets/img/experiencias/e02-1280.webp" srcset="assets/img/experiencias/e02-960.webp 960w, assets/img/experiencias/e02-1280.webp 1280w, assets/img/experiencias/e02-1672.webp 1672w" sizes="(orientation: portrait) 100vw, 58vw" width="1672" height="941" alt="Espaço de convivência ao ar livre entre coníferas na hora azul: braseiro de pedra aceso, sofás baixos com mantas, chá e espumante servidos e lanternas no chão." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <figure class="quadro" data-q="3">
+        <picture>
+          <source type="image/avif" srcset="assets/img/experiencias/g01-960.avif 960w, assets/img/experiencias/g01-1280.avif 1280w, assets/img/experiencias/g01-1672.avif 1672w" sizes="(orientation: portrait) 100vw, 58vw">
+          <img src="assets/img/experiencias/g01-1280.webp" srcset="assets/img/experiencias/g01-960.webp 960w, assets/img/experiencias/g01-1280.webp 1280w, assets/img/experiencias/g01-1672.webp 1672w" sizes="(orientation: portrait) 100vw, 58vw" width="1672" height="941" alt="Restaurante à noite: mesa posta com vela acesa, taças de cristal e guardanapo de linho, luminárias âmbar e montanhas nevadas sob o céu azul-escuro atrás do vidro curvo." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <figure class="quadro" data-q="4">
+        <picture>
+          <source type="image/avif" srcset="assets/img/experiencias/b02-960.avif 960w, assets/img/experiencias/b02-1280.avif 1280w, assets/img/experiencias/b02-1672.avif 1672w" sizes="(orientation: portrait) 100vw, 58vw">
+          <img src="assets/img/experiencias/b02-1280.webp" srcset="assets/img/experiencias/b02-960.webp 960w, assets/img/experiencias/b02-1280.webp 1280w, assets/img/experiencias/b02-1672.webp 1672w" sizes="(orientation: portrait) 100vw, 58vw" width="1672" height="941" alt="Lounge à noite: lareira redonda suspensa acesa, chá servido numa mesa de pedra, livros, sofás com manta de lã e os picos nevados ao luar atrás do vidro." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+
+      <div class="dia__texto" aria-live="polite">
+        <p class="dia__corpo is-ativo" data-t="0">Comece o dia nas águas aquecidas do spa, enquanto a luz da manhã revela as montanhas.</p>
+        <p class="dia__corpo" data-t="1">Relaxe à beira da piscina panorâmica e contemple o vale enquanto o sol se despede.</p>
+        <p class="dia__corpo" data-t="2">Mantas, chá e o calor do fogo. Um convite para permanecer entre as coníferas.</p>
+        <p class="dia__corpo" data-t="3">Sabores, iluminação intimista e uma mesa diante das montanhas.</p>
+        <p class="dia__corpo" data-t="4">Encerre o dia junto à lareira, no silêncio das montanhas.</p>
+      </div>
+      <p class="dia__numero" aria-hidden="true" data-numero>01</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 · Reservar ============ -->
+<section class="reservar" id="reservar" tabindex="-1" data-tom="escuro" data-cena="reservar" aria-labelledby="reservar-t">
+  <svg class="cotas cotas--reservar" aria-hidden="true" data-cotas="11" preserveAspectRatio="none" viewBox="0 0 1000 600"></svg>
+  <div class="reservar__grade">
+    <div class="reservar__texto">
+      <p class="rotulo revela">Reservas</p>
+      <h2 class="titulo titulo--grande titulo--claro revela" id="reservar-t">As montanhas <em>esperam por você.</em></h2>
+      <p class="corpo corpo--claro revela">Planeje sua estadia e descubra uma nova perspectiva de hospitalidade.</p>
+    </div>
+    <form class="cartao revela" action="reservas/" method="get" data-estadia aria-labelledby="cartao-t">
+      <p class="cartao__t" id="cartao-t">Sua estadia</p>
+      <div class="cartao__campos">
+        <div class="campo campo--largo" data-periodo>
+          <input type="date" name="entrada" aria-label="Entrada">
+          <input type="date" name="saida" aria-label="Saída">
+        </div>
+        <label class="campo"><span>Hóspedes</span>
+          <select name="hospedes"><option value="1">1 hóspede</option><option value="2" selected>2 hóspedes</option><option value="3">3 hóspedes</option><option value="4">4 hóspedes</option></select>
+        </label>
+        <label class="campo"><span>Acomodação</span>
+          <select name="suite"><option value="">Ver as duas</option><option value="panorama">Suíte Panorama</option><option value="signature">Signature Duplex</option></select>
+        </label>
+      </div>
+      <button class="acao acao--escura acao--larga" type="submit">Consultar disponibilidade</button>
+      <p class="cartao__aviso">Demonstração de portfólio — nenhuma reserva ou cobrança real será efetuada.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ Fecho: à noite, o resort visto do outro lado do vale; a marca no céu ============ -->
+<footer class="fecho" data-tom="escuro" data-cena="fecho">
+  <div class="fecho__palco" aria-hidden="true">
+    <!-- F01 aprovada em 02/12/2026 (master em assets-origem/fecho/, 1672 × 941 nativo, sem upscale) -->
+    <picture>
+      <source type="image/avif" srcset="assets/img/fecho/f01-960.avif 960w, assets/img/fecho/f01-1280.avif 1280w, assets/img/fecho/f01-1672.avif 1672w" sizes="max(100vw, 120svh)">
+      <img src="assets/img/fecho/f01-1280.webp" srcset="assets/img/fecho/f01-960.webp 960w, assets/img/fecho/f01-1280.webp 1280w, assets/img/fecho/f01-1672.webp 1672w" sizes="max(100vw, 120svh)" width="1672" height="941" alt="" loading="lazy" decoding="async">
+    </picture>
+  </div>
+  <div class="fecho__base">
+    <div class="fecho__convite">
+      <p class="fecho__frase">Até breve, <em>entre montanhas.</em></p>
+      <a class="acao" href="reservas/">Planejar minha estadia</a>
+    </div>
+    <div class="fecho__linha">
+      <nav class="fecho__nav" aria-label="Rodapé">
+        <a href="#suites">Suítes</a><a href="#arquitetura">Arquitetura</a><a href="#um-dia">Um dia no VÉRAN</a><a href="reservas/">Reservar</a>
+      </nav>
+      <a class="fecho__topo" href="#topo">Voltar ao topo ↑</a>
+    </div>
+    <p class="fecho__credito">VÉRAN — Private Retreat. Projeto conceitual de hospitalidade. Nenhuma operação real.</p>
+  </div>
+</footer>
+
+<script src="assets/js/edicao.js?v=15" defer></script>
+<script src="assets/js/calendario.js?v=6" defer></script>
+</body>
+</html>

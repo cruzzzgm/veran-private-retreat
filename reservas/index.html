@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reservas — VÉRAN Private Retreat</title>
+<meta name="description" content="Planeje uma estadia demonstrativa no VÉRAN. Projeto conceitual de hospitalidade.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#101813">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/edicao.css?v=6">
+<link rel="stylesheet" href="../assets/css/calendario.css?v=6">
+<link rel="stylesheet" href="reservas.css?v=6">
+</head>
+<body class="rsv">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Painel da acomodação: a fotografia acompanha a escolha -->
+<aside class="rsv-painel" aria-hidden="true">
+  <figure class="rsv-painel__foto" data-rsv-foto>
+    <img data-id="panorama" class="is-ativa" src="../assets/img/retiro/r01-suite-1280.webp" srcset="../assets/img/retiro/r01-suite-960.webp 960w, ../assets/img/retiro/r01-suite-1280.webp 1280w, ../assets/img/retiro/r01-suite-1672.webp 1672w" sizes="(orientation: portrait) 100vw, 44vw" width="1672" height="941" alt="">
+    <img data-id="signature" src="../assets/img/retiro/r03-signature-1280.webp" srcset="../assets/img/retiro/r03-signature-960.webp 960w, ../assets/img/retiro/r03-signature-1280.webp 1280w, ../assets/img/retiro/r03-signature-1672.webp 1672w" sizes="(orientation: portrait) 100vw, 44vw" width="1672" height="941" alt="" loading="lazy">
+  </figure>
+  <p class="rsv-painel__marca">VÉRAN</p>
+</aside>
+
+<div class="rsv-conteudo">
+  <header class="rsv-topo">
+    <a class="rsv-topo__voltar" href="../">← Voltar ao VÉRAN</a>
+    <span class="rsv-topo__marca">VÉRAN · Private Retreat</span>
+  </header>
+
+  <p class="rsv-aviso" role="note"><b>Demonstração de portfólio.</b> Nenhuma reserva ou cobrança real será efetuada. Valores e disponibilidade são ilustrativos.</p>
+
+  <main id="conteudo" class="rsv-main" data-rsv>
+    <p class="rotulo rotulo--escuro">Reservas</p>
+    <h1 class="rsv-h1">Planeje sua estadia.</h1>
+
+    <ol class="rsv-passos" aria-label="Etapas da reserva">
+      <li data-passo-rotulo="1" aria-current="step">Estadia</li>
+      <li data-passo-rotulo="2">Acomodação</li>
+      <li data-passo-rotulo="3">Dados</li>
+      <li data-passo-rotulo="4">Confirmação</li>
+    </ol>
+
+    <div class="rsv-grade">
+      <div class="rsv-coluna">
+        <!-- 1 · Estadia -->
+        <section class="rsv-etapa is-ativa" data-etapa="1" aria-labelledby="t1">
+          <h2 id="t1" class="rsv-h2">Datas e hóspedes</h2>
+          <div class="rsv-campos">
+            <div class="campo campo--largo" data-periodo>
+              <input type="date" id="entrada" name="entrada" aria-label="Entrada" required>
+              <input type="date" id="saida" name="saida" aria-label="Saída" required>
+            </div>
+            <label class="campo" for="hospedes"><span>Hóspedes</span>
+              <select id="hospedes" name="hospedes">
+                <option value="1">1 hóspede</option><option value="2" selected>2 hóspedes</option>
+                <option value="3">3 hóspedes</option><option value="4">4 hóspedes</option>
+              </select>
+            </label>
+          </div>
+          <p class="rsv-erro" data-erro="1" role="alert" hidden></p>
+          <div class="rsv-acoes">
+            <button class="acao acao--escura" type="button" data-avancar="2">Escolher acomodação</button>
+          </div>
+        </section>
+
+        <!-- 2 · Acomodação -->
+        <section class="rsv-etapa" data-etapa="2" aria-labelledby="t2" hidden>
+          <h2 id="t2" class="rsv-h2">Acomodação</h2>
+          <div class="rsv-suites" role="radiogroup" aria-label="Categoria de acomodação" data-suites-rsv></div>
+          <p class="rsv-erro" data-erro="2" role="alert" hidden></p>
+          <div class="rsv-acoes">
+            <button class="rsv-voltar" type="button" data-voltar="1">← Datas</button>
+            <button class="acao acao--escura" type="button" data-avancar="3">Continuar</button>
+          </div>
+        </section>
+
+        <!-- 3 · Dados -->
+        <section class="rsv-etapa" data-etapa="3" aria-labelledby="t3" hidden>
+          <h2 id="t3" class="rsv-h2">Dados do hóspede</h2>
+          <p class="rsv-nota">Campos preenchidos com um perfil fictício. Esta demonstração não coleta, transmite nem armazena dados pessoais.</p>
+          <div class="rsv-campos">
+            <label class="campo" for="nome"><span>Nome (fictício)</span><input type="text" id="nome" value="Hóspede Demonstração" readonly></label>
+            <label class="campo" for="email"><span>E-mail (fictício)</span><input type="text" id="email" value="demo@exemplo.invalid" readonly></label>
+            <label class="campo campo--largo" for="obs"><span>Observações</span><textarea id="obs" rows="3" placeholder="Opcional"></textarea></label>
+          </div>
+          <div class="rsv-acoes">
+            <button class="rsv-voltar" type="button" data-voltar="2">← Acomodação</button>
+            <button class="acao acao--escura" type="button" data-avancar="4">Confirmar reserva demonstrativa</button>
+          </div>
+        </section>
+
+        <!-- 4 · Confirmação -->
+        <section class="rsv-etapa" data-etapa="4" aria-labelledby="t4" hidden>
+          <h2 id="t4" class="rsv-h2">Estadia demonstrativa registrada.</h2>
+          <p class="rsv-nota" role="status" data-confirm-nota>Nenhuma reserva foi criada, nenhum e-mail enviado e nenhuma cobrança efetuada.</p>
+          <dl class="rsv-resumo-final" data-confirm-lista></dl>
+          <div class="rsv-acoes">
+            <button class="rsv-voltar" type="button" data-reiniciar>Recomeçar</button>
+            <a class="acao acao--escura" href="../">Voltar ao VÉRAN</a>
+          </div>
+        </section>
+      </div>
+
+      <aside class="rsv-resumo" aria-labelledby="tr">
+        <h2 id="tr" class="rsv-resumo__t">Sua estadia</h2>
+        <dl data-resumo></dl>
+        <p class="rsv-resumo__aviso">Valores ilustrativos, em reais, definidos apenas para a demonstração.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="rsv-rodape"><p>VÉRAN — Private Retreat. Projeto conceitual de hospitalidade.</p></footer>
+</div>
+
+<script src="reservas.js?v=6" defer></script>
+<script src="../assets/js/calendario.js?v=6" defer></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+/* Calendário de período — gatilho em três superfícies (barra escura, cartão claro, /reservas/) e diálogo. */
+.periodo__botao {
+  display: grid; gap: 6px; width: 100%; min-height: 52px; padding: 0; text-align: left; background: none; border: 0; cursor: pointer; color: inherit;
+}
+.periodo__rot { font: 500 .6875rem / 1 var(--f-texto); font-stretch: 125%; letter-spacing: .14em; text-transform: uppercase; }
+.periodo__valor { position: relative; font-size: 1rem; padding-right: 28px; }
+.periodo__valor::after {
+  content: ""; position: absolute; right: 2px; top: 50%; width: 14px; height: 14px; transform: translateY(-50%); background: currentColor; opacity: .7;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M1 3h12v10H1zM1 6h12M4 1v3M10 1v3' fill='none' stroke='black' stroke-width='1.2'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M1 3h12v10H1zM1 6h12M4 1v3M10 1v3' fill='none' stroke='black' stroke-width='1.2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.barra .periodo__rot { color: rgb(var(--marfim-rgb) / .74); }
+.barra .periodo__valor { color: var(--marfim); }
+.campo .periodo__botao, .rsv .periodo__botao { padding-bottom: 8px; border-bottom: 1px solid rgb(16 24 19 / .32); }
+.campo .periodo__rot, .rsv .periodo__rot { color: var(--conifera); }
+.periodo__botao:hover .periodo__valor { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+
+/* campo nativo (sem JavaScript, ou recuperação após falha): nunca uma caixa branca sobre a barra escura */
+[data-periodo] input[type="date"] { min-height: 44px; padding: 6px 0; border: 0; border-bottom: 1px solid currentColor; background: transparent; font-size: 1rem; }
+.barra [data-periodo] input[type="date"] { color: var(--marfim); color-scheme: dark; border-bottom-color: rgb(var(--marfim-rgb) / .4); }
+.campo[data-periodo] input[type="date"], .rsv [data-periodo] input[type="date"] { color: var(--obsidiana); color-scheme: light; border-bottom-color: rgb(16 24 19 / .32); }
+[data-periodo]:has(input[type="date"]) { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+
+.cal { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; }
+.cal[hidden] { display: none; }
+.cal__fundo { position: absolute; inset: 0; background: rgb(var(--obsidiana-rgb) / .6); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); animation: cal-fade 260ms var(--curva) both; }
+.cal__painel {
+  position: relative; width: min(760px, 94vw); max-height: 92svh; overflow: auto; padding: clamp(22px, 3vw, 36px);
+  background: var(--marfim); color: var(--obsidiana); border-radius: 2px; box-shadow: 0 40px 100px -30px rgb(0 0 0 / .7);
+  animation: cal-entra 420ms var(--curva-longa) both;
+}
+@keyframes cal-fade { from { opacity: 0; } }
+@keyframes cal-entra { from { opacity: 0; transform: translateY(18px); } }
+@keyframes cal-sobe { from { transform: translateY(100%); } }
+.cal__topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid rgb(16 24 19 / .12); }
+.cal__t { font: 300 1.7rem / 1.1 var(--f-titulo); }
+.cal__resumo { margin-top: 6px; font: 500 .8125rem / 1.3 var(--f-texto); font-stretch: 125%; letter-spacing: .06em; text-transform: uppercase; color: var(--conifera); min-height: 1.3em; }
+.cal__x { width: 44px; height: 44px; border: 0; background: none; cursor: pointer; font-size: 1.1rem; }
+.cal__nav { display: flex; justify-content: space-between; margin: 16px 0 -44px; position: relative; z-index: 1; pointer-events: none; }
+.cal__nav .seta { pointer-events: auto; }
+.seta--clara { border-color: rgb(16 24 19 / .3); background: transparent; color: var(--obsidiana); }
+.seta--clara:hover { background: rgb(16 24 19 / .06); }
+.seta:disabled { opacity: .3; cursor: default; }
+.cal__meses { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 32px; }
+.cal__mes-t { text-align: center; font: 300 1.3rem / 44px var(--f-titulo); text-transform: capitalize; margin-bottom: 10px; }
+.cal__mes-t span { color: rgb(16 24 19 / .55); }
+.cal__grade { display: grid; grid-template-columns: repeat(7, 1fr); row-gap: 2px; }
+.cal__sem { text-align: center; text-decoration: none; font: 500 .6875rem / 32px var(--f-texto); font-stretch: 125%; color: rgb(16 24 19 / .6); }
+.cal__dia { position: relative; height: 44px; border: 0; background: none; cursor: pointer; font: 400 .9375rem / 1 var(--f-texto); color: var(--obsidiana); font-variant-numeric: tabular-nums; }
+.cal__dia:hover:not(:disabled) { box-shadow: inset 0 0 0 1px var(--obsidiana); }
+.cal__dia:disabled { color: rgb(16 24 19 / .3); cursor: default; }
+.cal__dia.is-hoje::after { content: ""; position: absolute; left: 50%; bottom: 7px; width: 4px; height: 4px; border-radius: 50%; background: var(--bronze); transform: translateX(-50%); }
+.cal__dia.is-dentro, .cal__dia.is-previa { background: rgb(53 72 59 / .14); }
+.cal__dia.is-ponta { background: var(--floresta); color: var(--marfim); }
+.cal__pe { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 22px; padding-top: 18px; border-top: 1px solid rgb(16 24 19 / .12); }
+.cal__limpar { min-height: 44px; background: none; border: 0; cursor: pointer; color: var(--conifera); font-weight: 500; }
+.cal__pe .acao:disabled { opacity: .4; cursor: default; }
+
+@media (max-width: 759px) {
+  .cal { place-items: end center; }
+  .cal__painel { width: 100%; max-height: 94svh; border-radius: 14px 14px 0 0; padding-bottom: calc(22px + env(safe-area-inset-bottom, 0px)); animation-name: cal-sobe; }
+  .cal__pe .acao { flex: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .cal__painel, .cal__fundo { animation: none; } }
