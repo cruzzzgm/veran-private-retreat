@@ -531,9 +531,12 @@ em { font-style: italic; }
 /* a entrada do hero espera a intro terminar */
 /* a entrada do hero espera só até o meio do mergulho: começa dentro da letra, em paralelo ao fim da intro */
 .intro-espera .entra, .intro-espera .hero__marca { animation-play-state: paused; }
+/* depois da intro o hero não tem por que esperar: atrasos comprimidos, tudo assentado quando a letra se abre */
+.intro-vista .entra { animation-delay: calc(var(--d, 0ms) * .4); }
+.intro-vista .hero__marca { animation-delay: 0s; }
 
 /* ===== hero mais quieto: texto menor e enquadrado; barra de reserva discreta ===== */
-.hero__conteudo { bottom: calc(96px + 3svh); width: min(40rem, calc(100vw - 2 * var(--margem))); }
+.hero__conteudo { bottom: calc(96px + 3svh); width: fit-content; min-width: min(40rem, calc(100vw - 2 * var(--margem))); max-width: calc(100vw - 2 * var(--margem)); }   /* a caixa acompanha a linha mais longa do título: em 1920×1080 a fonte guiada pela altura passava de 40rem e cortava "extraordinária" */
 .hero__conteudo .rotulo { font-size: .6875rem; margin-bottom: 1rem; }
 .hero__titulo { font-size: clamp(2rem, min(3.9vw, 6svh), 4.2rem); }
 .hero__lede { margin-top: 1rem; max-width: 36ch; font-size: .9375rem; line-height: 1.55; color: rgb(var(--marfim-rgb) / .86); }

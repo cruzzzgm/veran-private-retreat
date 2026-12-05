@@ -230,25 +230,22 @@
     const iniciar = () => {
       if (iniciou || feito) return; iniciou = true;
       const W = innerWidth, H = innerHeight;
-      let ox = W / 2, oy = H / 2, traco = W / 30;
-      // geometria medida do É (Archivo 800): traço de 11% a 36% da largura; vão inferior ~0,09 em abaixo do centro
-      try { const e = txt.getExtentOfChar(2), fs = parseFloat(getComputedStyle(txt).fontSize);
-        ox = e.x + e.width * .217; oy = H / 2 + fs * .09; traco = e.width * .233; } catch (e) { /* mira no centro */ }
+      // o centro da tela cai na barra do meio do R (medido em 1440×900 e 390×844: barra de ~0,15 em, centrada ~0,03 em abaixo do centro)
+      const fs = parseFloat(getComputedStyle(txt).fontSize) || W / 5;
       // a camada inteira (já rasterizada) é ampliada no compositor: fluido, sem redesenhar a máscara a cada quadro
       const svg = $('.intro__svg', intro);
-      svg.style.transformOrigin = `${ox}px ${oy}px`; svg.style.willChange = 'transform';
-      // zoom final: o traço do R cobre a tela inteira (com folga)
-      const dur = 3400, Z = Math.min(120, Math.max(30, 1.8 * W / traco));   // um só movimento: começa lento, acelera, entra no R, a letra do meio
-      const dx = W / 2 - ox, dy = H / 2 - oy;   // e desliza até o traço ficar no centro: a câmera entra nele
+      svg.style.transformOrigin = `${W / 2}px ${H / 2 + fs * .03}px`; svg.style.willChange = 'transform';
+      // zoom final: a barra do R cobre a tela inteira (com folga); a câmera vai reto ao centro, sem deslizar
+      const dur = 3400, Z = Math.min(140, Math.max(30, 1.9 * H / (fs * .15)));
       txt.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600, easing: 'ease-out', fill: 'forwards' });
       // zoom exponencial = câmera em velocidade constante; suavizado nas pontas (ease-in-out)
       const passos = [];
       for (let k = 0; k <= 32; k++) { const t = k / 32, e = t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-        passos.push({ transform: `translate(${(dx * e).toFixed(1)}px, ${(dy * e).toFixed(1)}px) scale(${Math.pow(Z, e).toFixed(3)})`, offset: t }); }
+        passos.push({ transform: `scale(${Math.pow(Z, e).toFixed(3)})`, offset: t }); }
       svg.animate(passos, { duration: dur, easing: 'linear', fill: 'forwards' });
       intro.animate([{ opacity: 1 }, { opacity: 1, offset: .86 }, { opacity: 0 }], { duration: dur, fill: 'forwards' }).onfinish = fim;
       // o hero começa a entrar no meio do mergulho: o título já sobe dentro da letra enquanto ela se abre
-      setTimeout(() => document.documentElement.classList.remove('intro-espera'), dur * .55);
+      setTimeout(() => document.documentElement.classList.remove('intro-espera'), dur * .45);
       setTimeout(fim, dur + 1500);   // segurança contada do início do mergulho, não da carga (senão corta no meio)
     };
     (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => requestAnimationFrame(iniciar));

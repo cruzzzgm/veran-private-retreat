@@ -20,13 +20,13 @@
   <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <!-- ?v=: versões anteriores ficam em cache do navegador; sem isto, HTML novo pode rodar com CSS/JS antigos -->
-  <link rel="stylesheet" href="assets/css/edicao.css?v=12">
+  <link rel="stylesheet" href="assets/css/edicao.css?v=14">
   <link rel="stylesheet" href="assets/css/calendario.css?v=6">
-  <script>document.documentElement.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-on','intro-espera')}catch(e){}</script>
+  <script>document.documentElement.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-on','intro-espera','intro-vista')}catch(e){}</script>
 </head>
 <body>
 <div class="intro" aria-hidden="true" data-intro>
-  <svg class="intro__svg" width="100%" height="100%"><defs><mask id="intro-m" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%"><rect width="100%" height="100%" fill="#fff"/><text data-intro-txt x="50%" y="50%" text-anchor="middle" dominant-baseline="central" fill="#000">VÉRAN</text></mask></defs><rect width="100%" height="100%" fill="#101813" mask="url(#intro-m)"/></svg>
+  <svg class="intro__svg" width="100%" height="100%"><defs><mask id="intro-m" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%"><rect width="100%" height="100%" fill="#fff"/><text data-intro-txt x="50%" y="50%" text-anchor="middle" dominant-baseline="central" fill="#000">VÉRAN</text></mask></defs><rect width="100%" height="100%" fill="#F0EDE5" mask="url(#intro-m)"/></svg>
 </div>
 <a class="pular" href="#manifesto">Pular para o conteúdo</a>
 
@@ -336,7 +336,7 @@
   </div>
 </footer>
 
-<script src="assets/js/edicao.js?v=15" defer></script>
+<script src="assets/js/edicao.js?v=16" defer></script>
 <script src="assets/js/calendario.js?v=6" defer></script>
 </body>
 </html>
